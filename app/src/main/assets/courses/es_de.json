@@ -1,0 +1,327 @@
+{
+  "courseId": "es_de",
+  "language": {
+    "code": "es",
+    "name": "Spanisch",
+    "nativeName": "Español",
+    "flag": "🇪🇸"
+  },
+  "cefrLevel": "A1",
+  "title": "Spanisch für Anfänger",
+  "description": "Lerne die Grundlagen der spanischen Sprache",
+  "totalXP": 5000,
+  "estimatedHours": 20,
+  "units": [
+    {
+      "unitId": "unit_1",
+      "title": "Grundlagen",
+      "description": "Begrüßungen und erste Wörter",
+      "order": 1,
+      "lessons": [
+        {
+          "lessonId": "lesson_1_1",
+          "title": "Hallo!",
+          "description": "Lerne dich vorzustellen",
+          "order": 1,
+          "xpReward": 10,
+          "exercises": [
+            {
+              "exerciseId": "ex_1_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "question": "Was bedeutet 'Hola'?",
+                "options": ["Hallo", "Tschüss", "Danke", "Bitte"],
+                "correctOptionIndex": 0,
+                "imageUrl": null,
+                "audioUrl": "audio/hola.mp3"
+              }
+            },
+            {
+              "exerciseId": "ex_1_1_2",
+              "type": "FillInBlank",
+              "instructions": "Vervollständige den Satz",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "sentence": "Me ___ Ana.",
+                "correctAnswer": "llamo",
+                "acceptedAnswers": ["llamo"],
+                "hint": "Ich heiße...",
+                "wordBank": ["llamo", "tengo", "soy", "estoy"]
+              }
+            },
+            {
+              "exerciseId": "ex_1_1_3",
+              "type": "Listening",
+              "instructions": "Höre und wähle die richtige Antwort",
+              "xpValue": 10,
+              "difficulty": "EASY",
+              "data": {
+                "audioUrl": "audio/buenos_dias.mp3",
+                "transcription": "Buenos días",
+                "question": "Was wurde gesagt?",
+                "options": ["Guten Morgen", "Gute Nacht", "Guten Abend", "Guten Tag"],
+                "correctOptionIndex": 0,
+                "playbackSpeed": 1.0
+              }
+            },
+            {
+              "exerciseId": "ex_1_1_4",
+              "type": "Translation",
+              "instructions": "Übersetze ins Spanische",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "sourceText": "Guten Tag",
+                "sourceLanguage": "GERMAN",
+                "targetLanguage": "SPANISH",
+                "correctTranslation": "Buenos días",
+                "acceptedTranslations": ["Buenos días", "Buenas tardes", "Hola"],
+                "wordBank": ["Buenos", "días", "Hola", "noches", "tardes"]
+              }
+            },
+            {
+              "exerciseId": "ex_1_1_5",
+              "type": "Matching",
+              "instructions": "Verbinde die passenden Paare",
+              "xpValue": 10,
+              "difficulty": "EASY",
+              "data": {
+                "pairs": [
+                  {"left": "Hola", "right": "Hallo", "leftAudioUrl": "audio/hola.mp3", "rightAudioUrl": null},
+                  {"left": "Adiós", "right": "Tschüss", "leftAudioUrl": "audio/adios.mp3", "rightAudioUrl": null},
+                  {"left": "Gracias", "right": "Danke", "leftAudioUrl": "audio/gracias.mp3", "rightAudioUrl": null},
+                  {"left": "Por favor", "right": "Bitte", "leftAudioUrl": "audio/por_favor.mp3", "rightAudioUrl": null}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "hola",
+              "translation": "hallo",
+              "pronunciation": "/ˈo.la/",
+              "audioUrl": "audio/hola.mp3",
+              "exampleSentence": "¡Hola! ¿Cómo estás?",
+              "exampleTranslation": "Hallo! Wie geht es dir?"
+            },
+            {
+              "word": "adiós",
+              "translation": "tschüss",
+              "pronunciation": "/a.ˈðjos/",
+              "audioUrl": "audio/adios.mp3",
+              "exampleSentence": "¡Adiós, hasta mañana!",
+              "exampleTranslation": "Tschüss, bis morgen!"
+            },
+            {
+              "word": "gracias",
+              "translation": "danke",
+              "pronunciation": "/ˈɡɾa.θjas/",
+              "audioUrl": "audio/gracias.mp3",
+              "exampleSentence": "Muchas gracias por tu ayuda.",
+              "exampleTranslation": "Vielen Dank für deine Hilfe."
+            },
+            {
+              "word": "por favor",
+              "translation": "bitte",
+              "pronunciation": "/poɾ fa.ˈβoɾ/",
+              "audioUrl": "audio/por_favor.mp3",
+              "exampleSentence": "Un café, por favor.",
+              "exampleTranslation": "Einen Kaffee, bitte."
+            }
+          ]
+        },
+        {
+          "lessonId": "lesson_1_2",
+          "title": "Wie heißt du?",
+          "description": "Lerne nach Namen zu fragen",
+          "order": 2,
+          "xpReward": 10,
+          "exercises": [
+            {
+              "exerciseId": "ex_1_2_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "question": "Was bedeutet '¿Cómo te llamas?'",
+                "options": ["Wie heißt du?", "Wie alt bist du?", "Woher kommst du?", "Wie geht es dir?"],
+                "correctOptionIndex": 0,
+                "imageUrl": null,
+                "audioUrl": "audio/como_te_llamas.mp3"
+              }
+            },
+            {
+              "exerciseId": "ex_1_2_2",
+              "type": "Arrangement",
+              "instructions": "Ordne die Wörter zu einem Satz",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "correctSentence": "Me llamo Carlos",
+                "shuffledWords": ["llamo", "Me", "Carlos"],
+                "distractorWords": ["soy", "tengo"],
+                "translation": "Ich heiße Carlos"
+              }
+            },
+            {
+              "exerciseId": "ex_1_2_3",
+              "type": "Speaking",
+              "instructions": "Sprich den Satz nach",
+              "xpValue": 15,
+              "difficulty": "MEDIUM",
+              "data": {
+                "textToSpeak": "Mucho gusto",
+                "audioUrl": "audio/mucho_gusto.mp3",
+                "phoneticTranscription": "/ˈmu.tʃo ˈɡus.to/",
+                "minimumAccuracyScore": 0.7
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "nombre",
+              "translation": "Name",
+              "pronunciation": "/ˈnom.bɾe/",
+              "audioUrl": "audio/nombre.mp3",
+              "exampleSentence": "¿Cuál es tu nombre?",
+              "exampleTranslation": "Wie ist dein Name?"
+            },
+            {
+              "word": "llamarse",
+              "translation": "heißen",
+              "pronunciation": "/ʎa.ˈmaɾ.se/",
+              "audioUrl": "audio/llamarse.mp3",
+              "exampleSentence": "Me llamo María.",
+              "exampleTranslation": "Ich heiße María."
+            },
+            {
+              "word": "mucho gusto",
+              "translation": "freut mich (sehr)",
+              "pronunciation": "/ˈmu.tʃo ˈɡus.to/",
+              "audioUrl": "audio/mucho_gusto.mp3",
+              "exampleSentence": "Mucho gusto en conocerte.",
+              "exampleTranslation": "Freut mich, dich kennenzulernen."
+            }
+          ]
+        },
+        {
+          "lessonId": "lesson_1_3",
+          "title": "Zahlen 1-10",
+          "description": "Lerne die Zahlen",
+          "order": 3,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "ex_1_3_1",
+              "type": "Image",
+              "instructions": "Wähle die richtige Zahl",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "imageUrl": "images/number_5.png",
+                "correctWord": "cinco",
+                "options": ["tres", "cuatro", "cinco", "seis"],
+                "audioUrl": "audio/cinco.mp3"
+              }
+            },
+            {
+              "exerciseId": "ex_1_3_2",
+              "type": "Matching",
+              "instructions": "Verbinde Zahlen mit Wörtern",
+              "xpValue": 10,
+              "difficulty": "EASY",
+              "data": {
+                "pairs": [
+                  {"left": "1", "right": "uno", "leftAudioUrl": null, "rightAudioUrl": "audio/uno.mp3"},
+                  {"left": "2", "right": "dos", "leftAudioUrl": null, "rightAudioUrl": "audio/dos.mp3"},
+                  {"left": "3", "right": "tres", "leftAudioUrl": null, "rightAudioUrl": "audio/tres.mp3"},
+                  {"left": "4", "right": "cuatro", "leftAudioUrl": null, "rightAudioUrl": "audio/cuatro.mp3"},
+                  {"left": "5", "right": "cinco", "leftAudioUrl": null, "rightAudioUrl": "audio/cinco.mp3"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "uno", "translation": "eins", "pronunciation": "/ˈu.no/", "audioUrl": "audio/uno.mp3", "exampleSentence": "Uno más uno son dos.", "exampleTranslation": "Eins plus eins ist zwei."},
+            {"word": "dos", "translation": "zwei", "pronunciation": "/dos/", "audioUrl": "audio/dos.mp3", "exampleSentence": "Tengo dos hermanos.", "exampleTranslation": "Ich habe zwei Geschwister."},
+            {"word": "tres", "translation": "drei", "pronunciation": "/tɾes/", "audioUrl": "audio/tres.mp3", "exampleSentence": "Son las tres.", "exampleTranslation": "Es ist drei Uhr."},
+            {"word": "cuatro", "translation": "vier", "pronunciation": "/ˈkwa.tɾo/", "audioUrl": "audio/cuatro.mp3", "exampleSentence": "Hay cuatro estaciones.", "exampleTranslation": "Es gibt vier Jahreszeiten."},
+            {"word": "cinco", "translation": "fünf", "pronunciation": "/ˈθin.ko/", "audioUrl": "audio/cinco.mp3", "exampleSentence": "Tengo cinco dedos.", "exampleTranslation": "Ich habe fünf Finger."}
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_2",
+      "title": "Familie & Freunde",
+      "description": "Lerne über Familie zu sprechen",
+      "order": 2,
+      "lessons": [
+        {
+          "lessonId": "lesson_2_1",
+          "title": "Meine Familie",
+          "description": "Familienmitglieder kennenlernen",
+          "order": 1,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "ex_2_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "question": "Was bedeutet 'madre'?",
+                "options": ["Mutter", "Vater", "Schwester", "Bruder"],
+                "correctOptionIndex": 0,
+                "imageUrl": "images/mother.png",
+                "audioUrl": "audio/madre.mp3"
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "madre", "translation": "Mutter", "pronunciation": "/ˈma.ðɾe/", "audioUrl": "audio/madre.mp3", "exampleSentence": "Mi madre es muy cariñosa.", "exampleTranslation": "Meine Mutter ist sehr liebevoll."},
+            {"word": "padre", "translation": "Vater", "pronunciation": "/ˈpa.ðɾe/", "audioUrl": "audio/padre.mp3", "exampleSentence": "Mi padre trabaja mucho.", "exampleTranslation": "Mein Vater arbeitet viel."},
+            {"word": "hermano", "translation": "Bruder", "pronunciation": "/eɾ.ˈma.no/", "audioUrl": "audio/hermano.mp3", "exampleSentence": "Tengo un hermano mayor.", "exampleTranslation": "Ich habe einen älteren Bruder."},
+            {"word": "hermana", "translation": "Schwester", "pronunciation": "/eɾ.ˈma.na/", "audioUrl": "audio/hermana.mp3", "exampleSentence": "Mi hermana es muy inteligente.", "exampleTranslation": "Meine Schwester ist sehr intelligent."}
+          ]
+        }
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "topic": "Personalpronomen",
+      "explanation": "Im Spanischen gibt es folgende Personalpronomen: yo (ich), tú (du), él/ella/usted (er/sie/Sie), nosotros (wir), vosotros (ihr), ellos/ellas/ustedes (sie/Sie).",
+      "examples": [
+        "Yo soy María. - Ich bin María.",
+        "Tú eres muy amable. - Du bist sehr nett.",
+        "Él es mi hermano. - Er ist mein Bruder."
+      ]
+    },
+    {
+      "topic": "Ser vs Estar",
+      "explanation": "Beide Verben bedeuten 'sein', aber ser wird für permanente Eigenschaften verwendet, estar für temporäre Zustände oder Orte.",
+      "examples": [
+        "Soy alemán. - Ich bin Deutscher. (permanent)",
+        "Estoy cansado. - Ich bin müde. (temporär)",
+        "Estoy en Madrid. - Ich bin in Madrid. (Ort)"
+      ]
+    }
+  ],
+  "culturalNotes": [
+    {
+      "title": "Begrüßungen in Spanien",
+      "content": "In Spanien ist es üblich, sich mit zwei Küsschen auf die Wangen zu begrüßen (links dann rechts). Dies gilt unter Freunden und Familie, nicht im geschäftlichen Kontext."
+    },
+    {
+      "title": "Siesta",
+      "content": "Die Siesta ist eine traditionelle Mittagspause zwischen 14 und 17 Uhr. Viele Geschäfte schließen in dieser Zeit."
+    }
+  ]
+}

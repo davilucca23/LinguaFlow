@@ -1,0 +1,257 @@
+{
+  "courseId": "en_de",
+  "language": {
+    "code": "en",
+    "name": "Englisch",
+    "nativeName": "English",
+    "flag": "🇬🇧"
+  },
+  "cefrLevel": "A1",
+  "title": "Englisch für Anfänger",
+  "description": "Lerne die Grundlagen der englischen Sprache",
+  "totalXP": 5000,
+  "estimatedHours": 20,
+  "units": [
+    {
+      "unitId": "unit_1",
+      "title": "Grundlagen",
+      "description": "Begrüßungen und erste Wörter",
+      "order": 0,
+      "lessons": [
+        {
+          "lessonId": "en_lesson_1_1",
+          "title": "Hello!",
+          "description": "Lerne dich vorzustellen",
+          "order": 0,
+          "xpReward": 10,
+          "exercises": [
+            {
+              "exerciseId": "en_ex_1_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'Hello'?",
+                "options": ["Hallo", "Tschüss", "Danke", "Bitte"],
+                "correctIndex": 0,
+                "imageUrl": null,
+                "audioUrl": null
+              }
+            },
+            {
+              "exerciseId": "en_ex_1_1_2",
+              "type": "FillInBlank",
+              "instructions": "Vervollständige den Satz",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "sentence": "My ___ is Anna.",
+                "correctAnswer": "name",
+                "alternatives": ["name"],
+                "hint": "Mein ... ist Anna",
+                "wordBank": ["name", "have", "am", "is"]
+              }
+            },
+            {
+              "exerciseId": "en_ex_1_1_3",
+              "type": "Translation",
+              "instructions": "Übersetze ins Englische",
+              "xpValue": 10,
+              "difficulty": "medium",
+              "data": {
+                "sourceText": "Guten Tag",
+                "correctTranslation": "Good day",
+                "alternatives": ["Hello", "Good afternoon", "Good morning"],
+                "wordBank": ["Good", "day", "Hello", "morning", "afternoon"]
+              }
+            },
+            {
+              "exerciseId": "en_ex_1_1_4",
+              "type": "Matching",
+              "instructions": "Verbinde die passenden Paare",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "Hello", "right": "Hallo"},
+                  {"left": "Goodbye", "right": "Tschüss"},
+                  {"left": "Thank you", "right": "Danke"},
+                  {"left": "Please", "right": "Bitte"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "hello",
+              "translation": "hallo",
+              "pronunciation": "/həˈloʊ/",
+              "audioUrl": null,
+              "exampleSentence": "Hello! How are you?",
+              "exampleTranslation": "Hallo! Wie geht es dir?"
+            },
+            {
+              "word": "goodbye",
+              "translation": "tschüss",
+              "pronunciation": "/ɡʊdˈbaɪ/",
+              "audioUrl": null,
+              "exampleSentence": "Goodbye, see you tomorrow!",
+              "exampleTranslation": "Tschüss, bis morgen!"
+            }
+          ]
+        },
+        {
+          "lessonId": "en_lesson_1_2",
+          "title": "Wie geht es dir?",
+          "description": "Fragen und Antworten",
+          "order": 1,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "en_ex_1_2_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'How are you?'?",
+                "options": ["Wie geht es dir?", "Wie heißt du?", "Wo bist du?", "Was machst du?"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "en_ex_1_2_2",
+              "type": "Translation",
+              "instructions": "Übersetze ins Englische",
+              "xpValue": 10,
+              "difficulty": "medium",
+              "data": {
+                "sourceText": "Mir geht es gut",
+                "correctTranslation": "I am fine",
+                "alternatives": ["I'm fine", "I'm good", "I am good"]
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "how",
+              "translation": "wie",
+              "pronunciation": "/haʊ/",
+              "audioUrl": null,
+              "exampleSentence": "How are you today?",
+              "exampleTranslation": "Wie geht es dir heute?"
+            },
+            {
+              "word": "fine",
+              "translation": "gut",
+              "pronunciation": "/faɪn/",
+              "audioUrl": null,
+              "exampleSentence": "I am fine, thank you.",
+              "exampleTranslation": "Mir geht es gut, danke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_2",
+      "title": "Zahlen",
+      "description": "Lerne die Zahlen von 1-20",
+      "order": 1,
+      "lessons": [
+        {
+          "lessonId": "en_lesson_2_1",
+          "title": "Zahlen 1-10",
+          "description": "Die ersten zehn Zahlen",
+          "order": 0,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "en_ex_2_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Zahl",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'three'?",
+                "options": ["3", "2", "4", "5"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "en_ex_2_1_2",
+              "type": "Matching",
+              "instructions": "Verbinde Zahlen mit Wörtern",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "one", "right": "1"},
+                  {"left": "two", "right": "2"},
+                  {"left": "three", "right": "3"},
+                  {"left": "four", "right": "4"},
+                  {"left": "five", "right": "5"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "one", "translation": "eins", "pronunciation": "/wʌn/", "audioUrl": null, "exampleSentence": "I have one apple.", "exampleTranslation": "Ich habe einen Apfel."},
+            {"word": "two", "translation": "zwei", "pronunciation": "/tuː/", "audioUrl": null, "exampleSentence": "I have two cats.", "exampleTranslation": "Ich habe zwei Katzen."},
+            {"word": "three", "translation": "drei", "pronunciation": "/θriː/", "audioUrl": null, "exampleSentence": "Three plus three is six.", "exampleTranslation": "Drei plus drei ist sechs."}
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_3",
+      "title": "Farben",
+      "description": "Lerne die wichtigsten Farben",
+      "order": 2,
+      "lessons": [
+        {
+          "lessonId": "en_lesson_3_1",
+          "title": "Grundfarben",
+          "description": "Rot, Blau, Grün...",
+          "order": 0,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "en_ex_3_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Farbe",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'blue'?",
+                "options": ["blau", "rot", "grün", "gelb"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "en_ex_3_1_2",
+              "type": "Matching",
+              "instructions": "Verbinde Farben",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "red", "right": "rot"},
+                  {"left": "blue", "right": "blau"},
+                  {"left": "green", "right": "grün"},
+                  {"left": "yellow", "right": "gelb"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "red", "translation": "rot", "pronunciation": "/rɛd/", "audioUrl": null, "exampleSentence": "The apple is red.", "exampleTranslation": "Der Apfel ist rot."},
+            {"word": "blue", "translation": "blau", "pronunciation": "/bluː/", "audioUrl": null, "exampleSentence": "The sky is blue.", "exampleTranslation": "Der Himmel ist blau."},
+            {"word": "green", "translation": "grün", "pronunciation": "/ɡriːn/", "audioUrl": null, "exampleSentence": "Grass is green.", "exampleTranslation": "Gras ist grün."}
+          ]
+        }
+      ]
+    }
+  ]
+}

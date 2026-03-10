@@ -1,0 +1,915 @@
+{
+  "courseId": "ru_de",
+  "language": {
+    "code": "ru",
+    "name": "Russisch",
+    "nativeName": "Русский",
+    "flag": "🇷🇺",
+    "script": "cyrillic",
+    "requiresScriptModule": true
+  },
+  "cefrLevel": "A1",
+  "title": "Russisch für Anfänger",
+  "description": "Lerne die Grundlagen der russischen Sprache – inkl. kyrillisches Alphabet",
+  "totalXP": 6000,
+  "estimatedHours": 25,
+  "units": [
+    {
+      "unitId": "unit_0_alphabet",
+      "title": "Kyrillisches Alphabet",
+      "description": "Lerne das kyrillische Alphabet – Pflichtmodul vor dem Hauptkurs",
+      "order": 0,
+      "isScriptModule": true,
+      "requiredForMain": true,
+      "lessons": [
+        {
+          "lessonId": "alphabet_1",
+          "title": "Buchstaben А-Й",
+          "description": "Die 'einfachen' Buchstaben – einige sehen lateinisch aus",
+          "order": 1,
+          "xpReward": 20,
+          "exercises": [
+            {
+              "exerciseId": "alpha_1_1",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "А",
+                "pronunciation": "a (wie in 'Vater')",
+                "latinEquivalent": "A",
+                "audioUrl": "audio/ru/letters/a.mp3",
+                "options": ["А", "О", "Э", "У"],
+                "hint": "Sieht aus und klingt wie das deutsche 'A'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_2",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Б",
+                "pronunciation": "b (wie in 'Ball')",
+                "latinEquivalent": "B",
+                "audioUrl": "audio/ru/letters/b.mp3",
+                "options": ["Б", "В", "Ь", "Ъ"],
+                "hint": "Sieht aus wie eine '6' mit Strich"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_3",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "В",
+                "pronunciation": "w (wie in 'Wasser')",
+                "latinEquivalent": "V/W",
+                "audioUrl": "audio/ru/letters/v.mp3",
+                "options": ["В", "Б", "Р", "Ф"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'B', ist aber 'W'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_4",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Г",
+                "pronunciation": "g (wie in 'Gast')",
+                "latinEquivalent": "G",
+                "audioUrl": "audio/ru/letters/g.mp3",
+                "options": ["Г", "Л", "П", "Т"],
+                "hint": "Sieht aus wie ein umgedrehtes 'L'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_5",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Д",
+                "pronunciation": "d (wie in 'Dame')",
+                "latinEquivalent": "D",
+                "audioUrl": "audio/ru/letters/d.mp3",
+                "options": ["Д", "А", "Л", "Б"],
+                "hint": "Sieht aus wie ein kleines Haus mit Beinen"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_6",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Е",
+                "pronunciation": "je (wie in 'Jetzt')",
+                "latinEquivalent": "E/JE",
+                "audioUrl": "audio/ru/letters/je.mp3",
+                "options": ["Е", "Ё", "Э", "С"],
+                "hint": "Sieht aus wie 'E', klingt aber 'JE'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_7",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Ё",
+                "pronunciation": "jo (wie in 'Joghurt')",
+                "latinEquivalent": "JO",
+                "audioUrl": "audio/ru/letters/jo.mp3",
+                "options": ["Ё", "Е", "Э", "О"],
+                "hint": "E mit zwei Punkten = 'JO'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_8",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Ж",
+                "pronunciation": "sch (stimmhaft, wie in 'Garage')",
+                "latinEquivalent": "ZH",
+                "audioUrl": "audio/ru/letters/zh.mp3",
+                "options": ["Ж", "Ш", "Щ", "Ц"],
+                "hint": "Sieht aus wie ein Käfer – 'Жук'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_9",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "З",
+                "pronunciation": "s (stimmhaft, wie in 'Sonne')",
+                "latinEquivalent": "Z",
+                "audioUrl": "audio/ru/letters/z.mp3",
+                "options": ["З", "Э", "С", "В"],
+                "hint": "Sieht aus wie die Zahl '3'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_10",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "И",
+                "pronunciation": "i (wie in 'Igel')",
+                "latinEquivalent": "I",
+                "audioUrl": "audio/ru/letters/i.mp3",
+                "options": ["И", "Й", "Н", "П"],
+                "hint": "Spiegelverkehrtes 'N' = 'I'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_11",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Й",
+                "pronunciation": "j (kurz, wie in 'Mai')",
+                "latinEquivalent": "J",
+                "audioUrl": "audio/ru/letters/j.mp3",
+                "options": ["Й", "И", "Ы", "У"],
+                "hint": "И mit Häkchen = kurzes 'J'"
+              }
+            },
+            {
+              "exerciseId": "alpha_1_12",
+              "type": "LetterMatching",
+              "instructions": "Verbinde die kyrillischen Buchstaben mit ihrem Laut",
+              "xpValue": 15,
+              "difficulty": "MEDIUM",
+              "data": {
+                "pairs": [
+                  {"left": "А", "right": "a", "leftAudioUrl": "audio/ru/letters/a.mp3"},
+                  {"left": "Б", "right": "b", "leftAudioUrl": "audio/ru/letters/b.mp3"},
+                  {"left": "В", "right": "w", "leftAudioUrl": "audio/ru/letters/v.mp3"},
+                  {"left": "Г", "right": "g", "leftAudioUrl": "audio/ru/letters/g.mp3"},
+                  {"left": "Д", "right": "d", "leftAudioUrl": "audio/ru/letters/d.mp3"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "А", "translation": "a", "pronunciation": "/a/", "audioUrl": "audio/ru/letters/a.mp3"},
+            {"word": "Б", "translation": "b", "pronunciation": "/b/", "audioUrl": "audio/ru/letters/b.mp3"},
+            {"word": "В", "translation": "w/v", "pronunciation": "/v/", "audioUrl": "audio/ru/letters/v.mp3"},
+            {"word": "Г", "translation": "g", "pronunciation": "/g/", "audioUrl": "audio/ru/letters/g.mp3"},
+            {"word": "Д", "translation": "d", "pronunciation": "/d/", "audioUrl": "audio/ru/letters/d.mp3"},
+            {"word": "Е", "translation": "je", "pronunciation": "/je/", "audioUrl": "audio/ru/letters/je.mp3"},
+            {"word": "Ё", "translation": "jo", "pronunciation": "/jo/", "audioUrl": "audio/ru/letters/jo.mp3"},
+            {"word": "Ж", "translation": "sch (stimmhaft)", "pronunciation": "/ʐ/", "audioUrl": "audio/ru/letters/zh.mp3"},
+            {"word": "З", "translation": "s (stimmhaft)", "pronunciation": "/z/", "audioUrl": "audio/ru/letters/z.mp3"},
+            {"word": "И", "translation": "i", "pronunciation": "/i/", "audioUrl": "audio/ru/letters/i.mp3"},
+            {"word": "Й", "translation": "j (kurz)", "pronunciation": "/j/", "audioUrl": "audio/ru/letters/j.mp3"}
+          ]
+        },
+        {
+          "lessonId": "alphabet_2",
+          "title": "Buchstaben К-Ф",
+          "description": "Neue Formen lernen",
+          "order": 2,
+          "xpReward": 20,
+          "exercises": [
+            {
+              "exerciseId": "alpha_2_1",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "К",
+                "pronunciation": "k (wie in 'Katze')",
+                "latinEquivalent": "K",
+                "audioUrl": "audio/ru/letters/k.mp3",
+                "options": ["К", "Х", "Ж", "Н"],
+                "hint": "Sieht genauso aus wie das deutsche 'K'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_2",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Л",
+                "pronunciation": "l (wie in 'Lampe')",
+                "latinEquivalent": "L",
+                "audioUrl": "audio/ru/letters/l.mp3",
+                "options": ["Л", "П", "Д", "А"],
+                "hint": "Sieht aus wie ein Zelt oder Lambda"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_3",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "М",
+                "pronunciation": "m (wie in 'Mama')",
+                "latinEquivalent": "M",
+                "audioUrl": "audio/ru/letters/m.mp3",
+                "options": ["М", "Н", "И", "Т"],
+                "hint": "Identisch mit dem deutschen 'M'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_4",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Н",
+                "pronunciation": "n (wie in 'Name')",
+                "latinEquivalent": "N",
+                "audioUrl": "audio/ru/letters/n.mp3",
+                "options": ["Н", "И", "П", "М"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'H', ist aber 'N'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_5",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "О",
+                "pronunciation": "o (wie in 'Ofen')",
+                "latinEquivalent": "O",
+                "audioUrl": "audio/ru/letters/o.mp3",
+                "options": ["О", "А", "Э", "Ю"],
+                "hint": "Identisch mit dem deutschen 'O'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_6",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "П",
+                "pronunciation": "p (wie in 'Papa')",
+                "latinEquivalent": "P",
+                "audioUrl": "audio/ru/letters/p.mp3",
+                "options": ["П", "Н", "И", "Л"],
+                "hint": "Sieht aus wie ein griechisches Pi (π)"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_7",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Р",
+                "pronunciation": "r (gerollt, wie in 'Regen')",
+                "latinEquivalent": "R",
+                "audioUrl": "audio/ru/letters/r.mp3",
+                "options": ["Р", "П", "Ь", "Ъ"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'P', ist aber 'R'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_8",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "С",
+                "pronunciation": "s (stimmlos, wie in 'Sonne')",
+                "latinEquivalent": "S",
+                "audioUrl": "audio/ru/letters/s.mp3",
+                "options": ["С", "О", "Э", "Е"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'C', ist aber 'S'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_9",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Т",
+                "pronunciation": "t (wie in 'Tisch')",
+                "latinEquivalent": "T",
+                "audioUrl": "audio/ru/letters/t.mp3",
+                "options": ["Т", "Г", "П", "М"],
+                "hint": "Identisch mit dem deutschen 'T'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_10",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "У",
+                "pronunciation": "u (wie in 'Uhr')",
+                "latinEquivalent": "U",
+                "audioUrl": "audio/ru/letters/u.mp3",
+                "options": ["У", "Ч", "Й", "И"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'Y', ist aber 'U'"
+              }
+            },
+            {
+              "exerciseId": "alpha_2_11",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "letter": "Ф",
+                "pronunciation": "f (wie in 'Fisch')",
+                "latinEquivalent": "F",
+                "audioUrl": "audio/ru/letters/f.mp3",
+                "options": ["Ф", "Р", "Ь", "Б"],
+                "hint": "Sieht aus wie ein Gesicht mit zwei Ohren"
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "К", "translation": "k", "pronunciation": "/k/", "audioUrl": "audio/ru/letters/k.mp3"},
+            {"word": "Л", "translation": "l", "pronunciation": "/l/", "audioUrl": "audio/ru/letters/l.mp3"},
+            {"word": "М", "translation": "m", "pronunciation": "/m/", "audioUrl": "audio/ru/letters/m.mp3"},
+            {"word": "Н", "translation": "n", "pronunciation": "/n/", "audioUrl": "audio/ru/letters/n.mp3"},
+            {"word": "О", "translation": "o", "pronunciation": "/o/", "audioUrl": "audio/ru/letters/o.mp3"},
+            {"word": "П", "translation": "p", "pronunciation": "/p/", "audioUrl": "audio/ru/letters/p.mp3"},
+            {"word": "Р", "translation": "r", "pronunciation": "/r/", "audioUrl": "audio/ru/letters/r.mp3"},
+            {"word": "С", "translation": "s", "pronunciation": "/s/", "audioUrl": "audio/ru/letters/s.mp3"},
+            {"word": "Т", "translation": "t", "pronunciation": "/t/", "audioUrl": "audio/ru/letters/t.mp3"},
+            {"word": "У", "translation": "u", "pronunciation": "/u/", "audioUrl": "audio/ru/letters/u.mp3"},
+            {"word": "Ф", "translation": "f", "pronunciation": "/f/", "audioUrl": "audio/ru/letters/f.mp3"}
+          ]
+        },
+        {
+          "lessonId": "alphabet_3",
+          "title": "Buchstaben Х-Я",
+          "description": "Die 'schwierigen' Buchstaben – komplett anders als Latein",
+          "order": 3,
+          "xpReward": 25,
+          "exercises": [
+            {
+              "exerciseId": "alpha_3_1",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Х",
+                "pronunciation": "ch (wie in 'Bach')",
+                "latinEquivalent": "H/CH",
+                "audioUrl": "audio/ru/letters/kh.mp3",
+                "options": ["Х", "Ж", "К", "У"],
+                "hint": "⚠️ Falscher Freund! Sieht aus wie 'X', ist aber 'CH'"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_2",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ц",
+                "pronunciation": "z (wie in 'Zug')",
+                "latinEquivalent": "TS",
+                "audioUrl": "audio/ru/letters/ts.mp3",
+                "options": ["Ц", "Ч", "Щ", "У"],
+                "hint": "Sieht aus wie ein 'U' mit Häkchen unten"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_3",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ч",
+                "pronunciation": "tsch (wie in 'Tschüss')",
+                "latinEquivalent": "CH/TCH",
+                "audioUrl": "audio/ru/letters/ch.mp3",
+                "options": ["Ч", "Ц", "У", "Ш"],
+                "hint": "Sieht aus wie eine umgedrehte '4'"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_4",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ш",
+                "pronunciation": "sch (wie in 'Schule')",
+                "latinEquivalent": "SH",
+                "audioUrl": "audio/ru/letters/sh.mp3",
+                "options": ["Ш", "Щ", "Ж", "Ц"],
+                "hint": "Sieht aus wie ein 'W' mit Strich – stimmlos"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_5",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "HARD",
+              "data": {
+                "letter": "Щ",
+                "pronunciation": "schtsch (lang, weich)",
+                "latinEquivalent": "SHCH",
+                "audioUrl": "audio/ru/letters/shch.mp3",
+                "options": ["Щ", "Ш", "Ц", "Ч"],
+                "hint": "Ш mit Schwanz unten – längerer, weicher Laut"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_6",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ъ",
+                "pronunciation": "(Härtezeichen – kein Laut)",
+                "latinEquivalent": null,
+                "audioUrl": "audio/ru/letters/hard_sign.mp3",
+                "options": ["Ъ", "Ь", "Б", "Ы"],
+                "hint": "Härtezeichen – trennt Silben, wird nicht gesprochen"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_7",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "HARD",
+              "data": {
+                "letter": "Ы",
+                "pronunciation": "y (zwischen i und ü)",
+                "latinEquivalent": "Y",
+                "audioUrl": "audio/ru/letters/y.mp3",
+                "options": ["Ы", "Й", "И", "Ь"],
+                "hint": "Sieht aus wie 'bI' – ein tiefer, harter 'i'-Laut"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_8",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ь",
+                "pronunciation": "(Weichheitszeichen – kein Laut)",
+                "latinEquivalent": null,
+                "audioUrl": "audio/ru/letters/soft_sign.mp3",
+                "options": ["Ь", "Ъ", "Б", "Р"],
+                "hint": "Weichheitszeichen – macht vorherigen Laut weich"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_9",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Э",
+                "pronunciation": "e (wie in 'Bett')",
+                "latinEquivalent": "E",
+                "audioUrl": "audio/ru/letters/e.mp3",
+                "options": ["Э", "Е", "З", "С"],
+                "hint": "Gespiegeltes 'C' – reines 'E' ohne 'J'"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_10",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Ю",
+                "pronunciation": "ju (wie in 'Juni')",
+                "latinEquivalent": "YU",
+                "audioUrl": "audio/ru/letters/yu.mp3",
+                "options": ["Ю", "О", "Э", "Я"],
+                "hint": "Sieht aus wie 'I' und 'O' zusammen = 'JU'"
+              }
+            },
+            {
+              "exerciseId": "alpha_3_11",
+              "type": "LetterRecognition",
+              "instructions": "Höre und wähle den richtigen Buchstaben",
+              "xpValue": 5,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Я",
+                "pronunciation": "ja (wie in 'Jahre')",
+                "latinEquivalent": "YA",
+                "audioUrl": "audio/ru/letters/ya.mp3",
+                "options": ["Я", "А", "Ю", "Р"],
+                "hint": "Gespiegeltes 'R' = 'JA' – auch 'ich' auf Russisch!"
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "Х", "translation": "ch", "pronunciation": "/x/", "audioUrl": "audio/ru/letters/kh.mp3"},
+            {"word": "Ц", "translation": "z/ts", "pronunciation": "/ts/", "audioUrl": "audio/ru/letters/ts.mp3"},
+            {"word": "Ч", "translation": "tsch", "pronunciation": "/tʃ/", "audioUrl": "audio/ru/letters/ch.mp3"},
+            {"word": "Ш", "translation": "sch", "pronunciation": "/ʂ/", "audioUrl": "audio/ru/letters/sh.mp3"},
+            {"word": "Щ", "translation": "schtsch", "pronunciation": "/ɕː/", "audioUrl": "audio/ru/letters/shch.mp3"},
+            {"word": "Ы", "translation": "y (hart)", "pronunciation": "/ɨ/", "audioUrl": "audio/ru/letters/y.mp3"},
+            {"word": "Э", "translation": "e (rein)", "pronunciation": "/ɛ/", "audioUrl": "audio/ru/letters/e.mp3"},
+            {"word": "Ю", "translation": "ju", "pronunciation": "/ju/", "audioUrl": "audio/ru/letters/yu.mp3"},
+            {"word": "Я", "translation": "ja", "pronunciation": "/ja/", "audioUrl": "audio/ru/letters/ya.mp3"}
+          ]
+        },
+        {
+          "lessonId": "alphabet_4",
+          "title": "Falsche Freunde",
+          "description": "Buchstaben die vertraut aussehen, aber anders klingen!",
+          "order": 4,
+          "xpReward": 20,
+          "exercises": [
+            {
+              "exerciseId": "alpha_4_1",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "В",
+                "looksLike": "B",
+                "sounds": "W/V",
+                "correctSound": "w",
+                "options": ["b", "w", "f", "p"],
+                "audioUrl": "audio/ru/letters/v.mp3",
+                "mnemonic": "В wie Wodka – nicht wie Ball!"
+              }
+            },
+            {
+              "exerciseId": "alpha_4_2",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Н",
+                "looksLike": "H",
+                "sounds": "N",
+                "correctSound": "n",
+                "options": ["h", "n", "m", "r"],
+                "audioUrl": "audio/ru/letters/n.mp3",
+                "mnemonic": "Н wie Name – nicht wie Haus!"
+              }
+            },
+            {
+              "exerciseId": "alpha_4_3",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Р",
+                "looksLike": "P",
+                "sounds": "R",
+                "correctSound": "r",
+                "options": ["p", "r", "b", "f"],
+                "audioUrl": "audio/ru/letters/r.mp3",
+                "mnemonic": "Р wie Russland – gerollt wie ein Traktor!"
+              }
+            },
+            {
+              "exerciseId": "alpha_4_4",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "С",
+                "looksLike": "C",
+                "sounds": "S",
+                "correctSound": "s",
+                "options": ["c", "s", "z", "k"],
+                "audioUrl": "audio/ru/letters/s.mp3",
+                "mnemonic": "С wie Sonne – immer stimmloses S!"
+              }
+            },
+            {
+              "exerciseId": "alpha_4_5",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "У",
+                "looksLike": "Y",
+                "sounds": "U",
+                "correctSound": "u",
+                "options": ["y", "u", "i", "ü"],
+                "audioUrl": "audio/ru/letters/u.mp3",
+                "mnemonic": "У wie Uhr – nicht wie Yes!"
+              }
+            },
+            {
+              "exerciseId": "alpha_4_6",
+              "type": "FalseFriendExercise",
+              "instructions": "⚠️ Achtung! Diese Buchstaben sehen vertraut aus. Wie klingen sie wirklich?",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "letter": "Х",
+                "looksLike": "X",
+                "sounds": "CH",
+                "correctSound": "ch",
+                "options": ["x", "ch", "h", "k"],
+                "audioUrl": "audio/ru/letters/kh.mp3",
+                "mnemonic": "Х wie Bach – kehliges CH!"
+              }
+            }
+          ],
+          "vocabulary": []
+        },
+        {
+          "lessonId": "alphabet_5",
+          "title": "Erste Wörter lesen",
+          "description": "Lies einfache russische Wörter!",
+          "order": 5,
+          "xpReward": 25,
+          "exercises": [
+            {
+              "exerciseId": "alpha_5_1",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "МАМА",
+                "correctPronunciation": "mama",
+                "options": ["mama", "nana", "papa", "baba"],
+                "audioUrl": "audio/ru/words/mama.mp3",
+                "translation": "Mama",
+                "letterBreakdown": ["М=m", "А=a", "М=m", "А=a"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_2",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "ПАПА",
+                "correctPronunciation": "papa",
+                "options": ["papa", "nana", "baba", "dada"],
+                "audioUrl": "audio/ru/words/papa.mp3",
+                "translation": "Papa",
+                "letterBreakdown": ["П=p", "А=a", "П=p", "А=a"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_3",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "ДА",
+                "correctPronunciation": "da",
+                "options": ["da", "na", "ta", "pa"],
+                "audioUrl": "audio/ru/words/da.mp3",
+                "translation": "Ja",
+                "letterBreakdown": ["Д=d", "А=a"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_4",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "НЕТ",
+                "correctPronunciation": "njet",
+                "options": ["njet", "het", "net", "met"],
+                "audioUrl": "audio/ru/words/nyet.mp3",
+                "translation": "Nein",
+                "letterBreakdown": ["Н=n", "Е=je", "Т=t"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_5",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "ДОМ",
+                "correctPronunciation": "dom",
+                "options": ["dom", "tom", "nom", "rom"],
+                "audioUrl": "audio/ru/words/dom.mp3",
+                "translation": "Haus",
+                "letterBreakdown": ["Д=d", "О=o", "М=m"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_6",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "word": "КОТ",
+                "correctPronunciation": "kot",
+                "options": ["kot", "khat", "hot", "got"],
+                "audioUrl": "audio/ru/words/kot.mp3",
+                "translation": "Katze (Kater)",
+                "letterBreakdown": ["К=k", "О=o", "Т=t"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_7",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "HARD",
+              "data": {
+                "word": "РОССИЯ",
+                "correctPronunciation": "rossija",
+                "options": ["rossija", "possia", "roccia", "rossia"],
+                "audioUrl": "audio/ru/words/rossiya.mp3",
+                "translation": "Russland",
+                "letterBreakdown": ["Р=r", "О=o", "С=s", "С=s", "И=i", "Я=ja"]
+              }
+            },
+            {
+              "exerciseId": "alpha_5_8",
+              "type": "WordReading",
+              "instructions": "Lies das Wort und wähle die richtige Aussprache",
+              "xpValue": 10,
+              "difficulty": "HARD",
+              "data": {
+                "word": "МОСКВА",
+                "correctPronunciation": "moskwa",
+                "options": ["moskwa", "mockba", "moshka", "moskva"],
+                "audioUrl": "audio/ru/words/moskva.mp3",
+                "translation": "Moskau",
+                "letterBreakdown": ["М=m", "О=o", "С=s", "К=k", "В=w", "А=a"]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "мама", "translation": "Mama", "pronunciation": "/ˈmamə/", "audioUrl": "audio/ru/words/mama.mp3"},
+            {"word": "папа", "translation": "Papa", "pronunciation": "/ˈpapə/", "audioUrl": "audio/ru/words/papa.mp3"},
+            {"word": "да", "translation": "ja", "pronunciation": "/da/", "audioUrl": "audio/ru/words/da.mp3"},
+            {"word": "нет", "translation": "nein", "pronunciation": "/nʲet/", "audioUrl": "audio/ru/words/nyet.mp3"},
+            {"word": "дом", "translation": "Haus", "pronunciation": "/dom/", "audioUrl": "audio/ru/words/dom.mp3"},
+            {"word": "кот", "translation": "Katze/Kater", "pronunciation": "/kot/", "audioUrl": "audio/ru/words/kot.mp3"}
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_1_greetings",
+      "title": "Begrüßung",
+      "description": "Erste Sätze auf Russisch",
+      "order": 1,
+      "requiresCompletion": ["unit_0_alphabet"],
+      "lessons": [
+        {
+          "lessonId": "lesson_1_1",
+          "title": "Привет! – Hallo!",
+          "description": "Informelle Begrüßungen",
+          "order": 1,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "greet_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Was bedeutet 'Привет'?",
+              "xpValue": 5,
+              "difficulty": "EASY",
+              "data": {
+                "question": "Was bedeutet 'Привет'?",
+                "options": ["Hallo (informell)", "Auf Wiedersehen", "Guten Morgen", "Danke"],
+                "correctOptionIndex": 0,
+                "audioUrl": "audio/ru/words/privet.mp3"
+              }
+            },
+            {
+              "exerciseId": "greet_1_2",
+              "type": "Translation",
+              "instructions": "Übersetze ins Russische",
+              "xpValue": 10,
+              "difficulty": "MEDIUM",
+              "data": {
+                "sourceText": "Hallo!",
+                "sourceLanguage": "GERMAN",
+                "targetLanguage": "RUSSIAN",
+                "correctTranslation": "Привет",
+                "acceptedTranslations": ["Привет", "Привет!"],
+                "wordBank": ["При", "вет", "Здрав", "ствуй"]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "привет", "translation": "hallo (informell)", "pronunciation": "/prʲɪˈvʲet/", "audioUrl": "audio/ru/words/privet.mp3", "exampleSentence": "Привет, как дела?", "exampleTranslation": "Hallo, wie geht's?"},
+            {"word": "здравствуйте", "translation": "guten Tag (formell)", "pronunciation": "/ˈzdrastvʊjtʲe/", "audioUrl": "audio/ru/words/zdravstvuyte.mp3", "exampleSentence": "Здравствуйте, меня зовут Анна.", "exampleTranslation": "Guten Tag, ich heiße Anna."},
+            {"word": "до свидания", "translation": "auf Wiedersehen", "pronunciation": "/dəsvʲɪˈdanʲɪjə/", "audioUrl": "audio/ru/words/do_svidaniya.mp3", "exampleSentence": "До свидания, до завтра!", "exampleTranslation": "Auf Wiedersehen, bis morgen!"},
+            {"word": "пока", "translation": "tschüss (informell)", "pronunciation": "/pɐˈka/", "audioUrl": "audio/ru/words/poka.mp3", "exampleSentence": "Пока, увидимся!", "exampleTranslation": "Tschüss, man sieht sich!"}
+          ]
+        }
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "topic": "Das kyrillische Alphabet",
+      "explanation": "Das russische Alphabet hat 33 Buchstaben: 10 Vokale, 21 Konsonanten, 2 Zeichen (Härte- und Weichheitszeichen). Viele Buchstaben sehen lateinischen ähnlich, klingen aber anders – diese 'falschen Freunde' muss man besonders üben.",
+      "examples": [
+        "В sieht aus wie B, klingt aber wie W",
+        "Н sieht aus wie H, klingt aber wie N",
+        "Р sieht aus wie P, klingt aber wie R"
+      ]
+    }
+  ],
+  "culturalNotes": [
+    {
+      "title": "Formelle vs. Informelle Anrede",
+      "content": "Im Russischen unterscheidet man streng zwischen 'ты' (du, informell) und 'вы' (Sie, formell). 'Привет' ist informell, 'Здравствуйте' ist formell – bei Fremden und Älteren immer die formelle Form!"
+    }
+  ]
+}

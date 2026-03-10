@@ -1,0 +1,254 @@
+{
+  "courseId": "fr_de",
+  "language": {
+    "code": "fr",
+    "name": "Französisch",
+    "nativeName": "Français",
+    "flag": "🇫🇷"
+  },
+  "cefrLevel": "A1",
+  "title": "Französisch für Anfänger",
+  "description": "Lerne die Grundlagen der französischen Sprache",
+  "totalXP": 5000,
+  "estimatedHours": 20,
+  "units": [
+    {
+      "unitId": "unit_1",
+      "title": "Grundlagen",
+      "description": "Begrüßungen und erste Wörter",
+      "order": 0,
+      "lessons": [
+        {
+          "lessonId": "fr_lesson_1_1",
+          "title": "Bonjour!",
+          "description": "Lerne dich vorzustellen",
+          "order": 0,
+          "xpReward": 10,
+          "exercises": [
+            {
+              "exerciseId": "fr_ex_1_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'Bonjour'?",
+                "options": ["Guten Tag", "Tschüss", "Danke", "Bitte"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "fr_ex_1_1_2",
+              "type": "FillInBlank",
+              "instructions": "Vervollständige den Satz",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "sentence": "Je ___ Anna.",
+                "correctAnswer": "m'appelle",
+                "alternatives": ["m'appelle"],
+                "hint": "Ich heiße...",
+                "wordBank": ["m'appelle", "suis", "ai", "parle"]
+              }
+            },
+            {
+              "exerciseId": "fr_ex_1_1_3",
+              "type": "Translation",
+              "instructions": "Übersetze ins Französische",
+              "xpValue": 10,
+              "difficulty": "medium",
+              "data": {
+                "sourceText": "Guten Tag",
+                "correctTranslation": "Bonjour",
+                "alternatives": ["Bonsoir", "Salut"]
+              }
+            },
+            {
+              "exerciseId": "fr_ex_1_1_4",
+              "type": "Matching",
+              "instructions": "Verbinde die passenden Paare",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "Bonjour", "right": "Guten Tag"},
+                  {"left": "Au revoir", "right": "Auf Wiedersehen"},
+                  {"left": "Merci", "right": "Danke"},
+                  {"left": "S'il vous plaît", "right": "Bitte"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "bonjour",
+              "translation": "guten tag",
+              "pronunciation": "/bɔ̃.ʒuʁ/",
+              "audioUrl": null,
+              "exampleSentence": "Bonjour! Comment allez-vous?",
+              "exampleTranslation": "Guten Tag! Wie geht es Ihnen?"
+            },
+            {
+              "word": "au revoir",
+              "translation": "auf wiedersehen",
+              "pronunciation": "/o ʁə.vwaʁ/",
+              "audioUrl": null,
+              "exampleSentence": "Au revoir, à demain!",
+              "exampleTranslation": "Auf Wiedersehen, bis morgen!"
+            }
+          ]
+        },
+        {
+          "lessonId": "fr_lesson_1_2",
+          "title": "Comment ça va?",
+          "description": "Fragen wie es geht",
+          "order": 1,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "fr_ex_1_2_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Übersetzung",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'Comment ça va?'?",
+                "options": ["Wie geht es?", "Wie heißt du?", "Wo bist du?", "Was machst du?"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "fr_ex_1_2_2",
+              "type": "Translation",
+              "instructions": "Übersetze ins Französische",
+              "xpValue": 10,
+              "difficulty": "medium",
+              "data": {
+                "sourceText": "Mir geht es gut",
+                "correctTranslation": "Ça va bien",
+                "alternatives": ["Je vais bien", "Très bien"]
+              }
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "comment",
+              "translation": "wie",
+              "pronunciation": "/kɔ.mɑ̃/",
+              "audioUrl": null,
+              "exampleSentence": "Comment tu t'appelles?",
+              "exampleTranslation": "Wie heißt du?"
+            },
+            {
+              "word": "bien",
+              "translation": "gut",
+              "pronunciation": "/bjɛ̃/",
+              "audioUrl": null,
+              "exampleSentence": "Je vais très bien.",
+              "exampleTranslation": "Mir geht es sehr gut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_2",
+      "title": "Les nombres",
+      "description": "Lerne die Zahlen von 1-20",
+      "order": 1,
+      "lessons": [
+        {
+          "lessonId": "fr_lesson_2_1",
+          "title": "Zahlen 1-10",
+          "description": "Die ersten zehn Zahlen",
+          "order": 0,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "fr_ex_2_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Zahl",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'trois'?",
+                "options": ["3", "2", "4", "5"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "fr_ex_2_1_2",
+              "type": "Matching",
+              "instructions": "Verbinde Zahlen mit Wörtern",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "un", "right": "1"},
+                  {"left": "deux", "right": "2"},
+                  {"left": "trois", "right": "3"},
+                  {"left": "quatre", "right": "4"},
+                  {"left": "cinq", "right": "5"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "un", "translation": "eins", "pronunciation": "/œ̃/", "audioUrl": null, "exampleSentence": "J'ai un chat.", "exampleTranslation": "Ich habe eine Katze."},
+            {"word": "deux", "translation": "zwei", "pronunciation": "/dø/", "audioUrl": null, "exampleSentence": "J'ai deux frères.", "exampleTranslation": "Ich habe zwei Brüder."},
+            {"word": "trois", "translation": "drei", "pronunciation": "/tʁwa/", "audioUrl": null, "exampleSentence": "Il y a trois pommes.", "exampleTranslation": "Es gibt drei Äpfel."}
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "unit_3",
+      "title": "Les couleurs",
+      "description": "Lerne die wichtigsten Farben",
+      "order": 2,
+      "lessons": [
+        {
+          "lessonId": "fr_lesson_3_1",
+          "title": "Grundfarben",
+          "description": "Rouge, bleu, vert...",
+          "order": 0,
+          "xpReward": 15,
+          "exercises": [
+            {
+              "exerciseId": "fr_ex_3_1_1",
+              "type": "MultipleChoice",
+              "instructions": "Wähle die richtige Farbe",
+              "xpValue": 5,
+              "difficulty": "easy",
+              "data": {
+                "question": "Was bedeutet 'bleu'?",
+                "options": ["blau", "rot", "grün", "gelb"],
+                "correctIndex": 0
+              }
+            },
+            {
+              "exerciseId": "fr_ex_3_1_2",
+              "type": "Matching",
+              "instructions": "Verbinde Farben",
+              "xpValue": 10,
+              "difficulty": "easy",
+              "data": {
+                "pairs": [
+                  {"left": "rouge", "right": "rot"},
+                  {"left": "bleu", "right": "blau"},
+                  {"left": "vert", "right": "grün"},
+                  {"left": "jaune", "right": "gelb"}
+                ]
+              }
+            }
+          ],
+          "vocabulary": [
+            {"word": "rouge", "translation": "rot", "pronunciation": "/ʁuʒ/", "audioUrl": null, "exampleSentence": "La pomme est rouge.", "exampleTranslation": "Der Apfel ist rot."},
+            {"word": "bleu", "translation": "blau", "pronunciation": "/blø/", "audioUrl": null, "exampleSentence": "Le ciel est bleu.", "exampleTranslation": "Der Himmel ist blau."},
+            {"word": "vert", "translation": "grün", "pronunciation": "/vɛʁ/", "audioUrl": null, "exampleSentence": "L'herbe est verte.", "exampleTranslation": "Das Gras ist grün."}
+          ]
+        }
+      ]
+    }
+  ]
+}
